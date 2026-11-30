@@ -432,6 +432,145 @@ footer {
     gap: 1rem;
 }
 
+// Schedule
+.schedule-tabs {
+    display: flex;
+    gap: .75rem;
+    margin: 0 0 2rem;
+    padding: 0;
+    flex-wrap: wrap;
+    list-style: none;
+}
+
+.schedule-tab {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-width: 12rem;
+    padding: .9rem 1.4rem;
+    color: $ink;
+    background: #fff;
+    border: 1px solid $line;
+    border-radius: 1rem;
+    text-align: left;
+    transition: all .2s ease;
+
+    strong { font-family: "Manrope", sans-serif; font-size: 1.15rem; font-weight: 800; }
+    span { font-size: .85rem; opacity: .65; }
+    &:hover { border-color: $blue; }
+
+    &.active {
+        color: #fff;
+        background: $ink;
+        border-color: $ink;
+        box-shadow: 0 .8rem 2rem rgba($ink, .18);
+        span { opacity: .8; }
+    }
+}
+
+.schedule-list {
+    max-width: 52rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.sched-item {
+    position: relative;
+    display: grid;
+    grid-template-columns: 7.5rem 1fr;
+    gap: 1.5rem;
+    padding: .45rem 0;
+
+    &::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        left: 7.5rem + .75rem - .05rem;
+        width: 2px;
+        background: $line;
+    }
+
+    &::after {
+        content: "";
+        position: absolute;
+        top: 1.45rem;
+        left: 7.5rem + .75rem - .45rem;
+        width: .9rem;
+        height: .9rem;
+        background: #fff;
+        border: 2px solid $blue;
+        border-radius: 50%;
+    }
+
+    &:first-child::before { top: 1.45rem; }
+    &:last-child::before { bottom: calc(100% - 1.45rem); }
+}
+
+.sched-time {
+    padding-top: 1.05rem;
+    color: $ink;
+    font-family: "Manrope", sans-serif;
+    font-size: .95rem;
+    font-weight: 800;
+    text-align: right;
+    white-space: nowrap;
+
+    span { display: block; color: rgba($ink, .45); font-size: .78rem; font-weight: 600; }
+}
+
+.sched-body {
+    display: flex;
+    gap: .25rem .9rem;
+    margin-left: 1.4rem;
+    padding: .95rem 1.25rem;
+    align-items: baseline;
+    flex-wrap: wrap;
+    background: #fff;
+    border: 1px solid $line;
+    border-radius: .9rem;
+}
+
+.sched-title { font-family: "Manrope", sans-serif; font-size: 1.05rem; font-weight: 800; }
+.sched-sub { color: rgba($ink, .6); font-size: .85rem; }
+
+.sched-talk:hover .sched-body { box-shadow: 0 .8rem 2rem rgba($ink, .07); }
+
+.sched-opening .sched-body { background: #e9f1fc; border-color: transparent; }
+
+.sched-break {
+    &::after { border-color: $line; }
+
+    .sched-body {
+        background: transparent;
+        border: 1px dashed rgba($ink, .22);
+    }
+
+    .sched-title { color: rgba($ink, .6); font-size: .95rem; font-weight: 700; }
+}
+
+.sched-item.is-invited {
+    &::after { background: $blue; }
+    .sched-body { background: #e9f1fc; border-color: rgba($blue, .25); }
+    .sched-sub {
+        color: $blue;
+        font-size: .68rem;
+        font-weight: 700;
+        letter-spacing: .1em;
+        text-transform: uppercase;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .schedule-tab { min-width: 0; flex: 1; }
+    .sched-item { grid-template-columns: 1fr; gap: 0; padding-left: 1.6rem; }
+    .sched-item::before { left: .35rem; }
+    .sched-item::after { left: 0; top: 1.15rem; }
+    .sched-time { padding: .6rem 0 .2rem; text-align: left; span { display: inline; } }
+    .sched-body { margin-left: 0; }
+}
+
 @media (max-width: 991.98px) {
     .navbar-collapse { padding: 1rem 0; }
     .nav-link { margin: .15rem 0; }

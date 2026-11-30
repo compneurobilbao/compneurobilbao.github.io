@@ -27,6 +27,8 @@ html(lang='en')
                         li.nav-item
                             a.nav-link(href='#speakers') Speakers
                         li.nav-item
+                            a.nav-link(href='#schedule') Schedule
+                        li.nav-item
                             a.nav-link(href='#organisers') Organisers
                         li.nav-item
                             a.nav-link.registration-link(href='#registration') Apply
@@ -268,6 +270,240 @@ html(lang='en')
                                 p.person-type PhD student
                                 h3 Javier Guerrero Ancil
                                 p Ghent University
+
+            section#schedule.section
+                .container
+                    .section-heading
+                        p.eyebrow Schedule
+                        h2 Two days, one programme.
+                        p Talks, discussion and breaks, from 8:30 to the end of each afternoon. Times are local (Bilbao).
+                    ul#scheduleTabs.nav.schedule-tabs(role='tablist')
+                        li.nav-item(role='presentation')
+                            button.schedule-tab(class='active', id='day1-tab', data-bs-toggle='tab', data-bs-target='#day1', type='button', role='tab', aria-controls='day1', aria-selected='true')
+                                strong Day 1
+                                span Monday 14 December
+                        li.nav-item(role='presentation')
+                            button.schedule-tab(class='', id='day2-tab', data-bs-toggle='tab', data-bs-target='#day2', type='button', role='tab', aria-controls='day2', aria-selected='false')
+                                strong Day 2
+                                span Tuesday 15 December
+                    .tab-content
+                        .tab-pane.fade(class='show active', id='day1', role='tabpanel', aria-labelledby='day1-tab', tabindex='0')
+                            ol.schedule-list
+                                li(class='sched-item sched-break')
+                                    time.sched-time 08:30
+                                        span  – 09:00
+                                    .sched-body
+                                        span.sched-title Welcome &amp; registration
+                                li(class='sched-item sched-opening')
+                                    time.sched-time 09:00
+                                        span  – 09:15
+                                    .sched-body
+                                        span.sched-title Opening
+                                li(class='sched-item sched-talk')
+                                    time.sched-time 09:15
+                                        span  – 09:45
+                                    .sched-body
+                                        span.sched-title Timo Kvamme
+                                li(class='sched-item sched-talk')
+                                    time.sched-time 09:45
+                                        span  – 10:15
+                                    .sched-body
+                                        span.sched-title Asier Erramuzpe
+                                li(class='sched-item sched-talk is-invited')
+                                    time.sched-time 10:15
+                                        span  – 10:45
+                                    .sched-body
+                                        span.sched-title Miguel Valencia
+                                        span.sched-sub Invited speaker
+                                li(class='sched-item sched-break')
+                                    time.sched-time 10:45
+                                        span  – 11:30
+                                    .sched-body
+                                        span.sched-title Coffee break
+                                li(class='sched-item sched-talk is-invited')
+                                    time.sched-time 11:30
+                                        span  – 12:00
+                                    .sched-body
+                                        span.sched-title Michal Javorka
+                                        span.sched-sub Invited speaker
+                                li(class='sched-item sched-talk is-invited')
+                                    time.sched-time 12:00
+                                        span  – 12:30
+                                    .sched-body
+                                        span.sched-title Luca Faes
+                                        span.sched-sub Invited speaker
+                                li(class='sched-item sched-talk is-invited')
+                                    time.sched-time 12:30
+                                        span  – 13:00
+                                    .sched-body
+                                        span.sched-title Yuri Antonacci
+                                        span.sched-sub Invited speaker
+                                li(class='sched-item sched-break')
+                                    time.sched-time 13:00
+                                        span  – 14:30
+                                    .sched-body
+                                        span.sched-title Lunch
+                                li(class='sched-item sched-talk')
+                                    time.sched-time 14:30
+                                        span  – 14:45
+                                    .sched-body
+                                        span.sched-title Laura Sparacino
+                                li(class='sched-item sched-talk')
+                                    time.sched-time 14:45
+                                        span  – 15:00
+                                    .sched-body
+                                        span.sched-title Giulio Tani Raffaelli
+                                li(class='sched-item sched-talk')
+                                    time.sched-time 15:00
+                                        span  – 15:15
+                                    .sched-body
+                                        span.sched-title Niels Van Santen – Gao Hao
+                                li(class='sched-item sched-talk')
+                                    time.sched-time 15:15
+                                        span  – 15:30
+                                    .sched-body
+                                        span.sched-title Unai Sainz-Lugarezaresti – Ibai Azpeitia Loiti
+                                li(class='sched-item sched-talk')
+                                    time.sched-time 15:30
+                                        span  – 15:45
+                                    .sched-body
+                                        span.sched-title Helder Pinto
+                                li(class='sched-item sched-talk')
+                                    time.sched-time 15:45
+                                        span  – 16:00
+                                    .sched-body
+                                        span.sched-title Malen Razkin – Amaia Irizar Sarasa
+                                li(class='sched-item sched-break')
+                                    time.sched-time 16:00
+                                        span  – 16:45
+                                    .sched-body
+                                        span.sched-title Coffee break
+                                li(class='sched-item sched-talk')
+                                    time.sched-time 16:45
+                                        span  – 17:00
+                                    .sched-body
+                                        span.sched-title Yunier Prieur Coloma
+                                li(class='sched-item sched-talk')
+                                    time.sched-time 17:00
+                                        span  – 17:15
+                                    .sched-body
+                                        span.sched-title Antonio Jimenez-Marin
+                                li(class='sched-item sched-talk')
+                                    time.sched-time 17:15
+                                        span  – 17:30
+                                    .sched-body
+                                        span.sched-title Borja Camino-Pontes
+                                        span.sched-sub NeuronUP Labs
+                                li(class='sched-item sched-talk')
+                                    time.sched-time 17:30
+                                        span  – 17:45
+                                    .sched-body
+                                        span.sched-title June Aranberria Allende
+                                        span.sched-sub KIRO Grifols
+                                li(class='sched-item sched-talk')
+                                    time.sched-time 17:45
+                                        span  – 18:00
+                                    .sched-body
+                                        span.sched-title Iker Entrena
+                                        span.sched-sub Tekniker
+                        .tab-pane.fade(class='', id='day2', role='tabpanel', aria-labelledby='day2-tab', tabindex='0')
+                            ol.schedule-list
+                                li(class='sched-item sched-break')
+                                    time.sched-time 08:30
+                                        span  – 09:00
+                                    .sched-body
+                                        span.sched-title Welcome &amp; registration
+                                li(class='sched-item sched-talk')
+                                    time.sched-time 09:00
+                                        span  – 09:30
+                                    .sched-body
+                                        span.sched-title Iñigo Gabilondo
+                                li(class='sched-item sched-talk')
+                                    time.sched-time 09:30
+                                        span  – 10:00
+                                    .sched-body
+                                        span.sched-title Rocío del Pino Sáez
+                                li(class='sched-item sched-talk')
+                                    time.sched-time 10:00
+                                        span  – 10:30
+                                    .sched-body
+                                        span.sched-title Paolo Bonifazi
+                                li(class='sched-item sched-talk')
+                                    time.sched-time 10:30
+                                        span  – 10:45
+                                    .sched-body
+                                        span.sched-title Javier Guerrero Ancil – Irene Franzone
+                                li(class='sched-item sched-break')
+                                    time.sched-time 10:45
+                                        span  – 11:30
+                                    .sched-body
+                                        span.sched-title Coffee break
+                                li(class='sched-item sched-talk')
+                                    time.sched-time 11:30
+                                        span  – 12:00
+                                    .sched-body
+                                        span.sched-title Maitane Barrenechea
+                                li(class='sched-item sched-talk')
+                                    time.sched-time 12:00
+                                        span  – 12:30
+                                    .sched-body
+                                        span.sched-title Unai Ayala Fernandez
+                                li(class='sched-item sched-talk')
+                                    time.sched-time 12:30
+                                        span  – 13:00
+                                    .sched-body
+                                        span.sched-title Ibai Diez
+                                li(class='sched-item sched-break')
+                                    time.sched-time 13:00
+                                        span  – 14:30
+                                    .sched-body
+                                        span.sched-title Lunch
+                                li(class='sched-item sched-talk is-invited')
+                                    time.sched-time 14:30
+                                        span  – 15:00
+                                    .sched-body
+                                        span.sched-title Wael El-Deredy
+                                        span.sched-sub Invited speaker
+                                li(class='sched-item sched-talk is-invited')
+                                    time.sched-time 15:00
+                                        span  – 15:30
+                                    .sched-body
+                                        span.sched-title Sebastiano Stramaglia
+                                        span.sched-sub Invited speaker
+                                li(class='sched-item sched-talk is-invited')
+                                    time.sched-time 15:30
+                                        span  – 16:00
+                                    .sched-body
+                                        span.sched-title Javier Rasero
+                                        span.sched-sub Invited speaker
+                                li(class='sched-item sched-break')
+                                    time.sched-time 16:00
+                                        span  – 16:45
+                                    .sched-body
+                                        span.sched-title Coffee break
+                                li(class='sched-item sched-talk')
+                                    time.sched-time 16:45
+                                        span  – 17:00
+                                    .sched-body
+                                        span.sched-title Izaro Fernandez-Iriondo
+                                li(class='sched-item sched-talk')
+                                    time.sched-time 17:00
+                                        span  – 17:15
+                                    .sched-body
+                                        span.sched-title Marta Arbizu
+                                        span.sched-sub NeuronUP Labs
+                                li(class='sched-item sched-talk')
+                                    time.sched-time 17:15
+                                        span  – 17:30
+                                    .sched-body
+                                        span.sched-title Jorge Garcia Condado
+                                        span.sched-sub Nucs AI
+                                li(class='sched-item sched-talk')
+                                    time.sched-time 17:30
+                                        span  – 17:45
+                                    .sched-body
+                                        span.sched-title Martin Iñiguez
+                                        span.sched-sub Ikerlan
 
             section#organisers.section
                 .container
