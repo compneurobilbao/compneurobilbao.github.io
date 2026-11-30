@@ -533,7 +533,7 @@ footer {
 }
 
 .sched-title { font-family: "Manrope", sans-serif; font-size: 1.05rem; font-weight: 800; }
-.sched-sub { color: rgba($ink, .6); font-size: .85rem; }
+.sched-sub { order: 2; flex-basis: 100%; color: rgba($ink, .6); font-size: .85rem; }
 
 .sched-talk:hover .sched-body { box-shadow: 0 .8rem 2rem rgba($ink, .07); }
 
@@ -553,13 +553,15 @@ footer {
 .sched-item.is-invited {
     &::after { background: $blue; }
     .sched-body { background: #e9f1fc; border-color: rgba($blue, .25); }
-    .sched-sub {
-        color: $blue;
-        font-size: .68rem;
-        font-weight: 700;
-        letter-spacing: .1em;
-        text-transform: uppercase;
-    }
+}
+
+.sched-badge {
+    order: 1;
+    color: $blue;
+    font-size: .68rem;
+    font-weight: 700;
+    letter-spacing: .1em;
+    text-transform: uppercase;
 }
 
 @media (max-width: 575.98px) {
