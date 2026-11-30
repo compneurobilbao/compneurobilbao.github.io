@@ -11066,6 +11066,8 @@ footer a { color: #fff; text-decoration: none; }
 }
 
 .sched-sub {
+  order: 2;
+  flex-basis: 100%;
   color: rgba(16, 47, 69, 0.6);
   font-size: 0.85rem;
 }
@@ -11099,7 +11101,9 @@ footer a { color: #fff; text-decoration: none; }
   background: #e9f1fc;
   border-color: rgba(18, 102, 212, 0.25);
 }
-.sched-item.is-invited .sched-sub {
+
+.sched-badge {
+  order: 1;
   color: #1266d4;
   font-size: 0.68rem;
   font-weight: 700;
